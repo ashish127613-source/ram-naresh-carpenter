@@ -1,0 +1,709 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#29150d">
+
+<title>Ram Naresh Vishwakarma Carpenter Works | Lucknow</title>
+
+<meta name="description" content="Ram Naresh Vishwakarma Carpenter Works in Lucknow. Furniture, wooden doors, beds, wardrobes, kitchen furniture, repairing and interior woodwork. Call 8090696084.">
+
+<meta name="keywords" content="Carpenter in Lucknow, Furniture Maker Lucknow, Wooden Doors, Wardrobe Maker, Carpenter Hans Khera, Ram Naresh Vishwakarma">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  width: 100%;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  font-family: Arial, sans-serif;
+  background: #f4eadb;
+  color: #301b12;
+  overflow-x: hidden;
+}
+
+:root {
+  --wood: #482517;
+  --dark: #24130d;
+  --gold: #d9a64b;
+  --cream: #f4eadb;
+  --light: #fff9ef;
+}
+
+header {
+  width: 100%;
+  background: var(--dark);
+  color: white;
+  padding: 18px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 2px solid var(--gold);
+}
+
+.logo {
+  font-size: 19px;
+  font-weight: bold;
+  line-height: 1.5;
+}
+
+.logo span {
+  display: block;
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.menu {
+  display: none;
+  background: transparent;
+  color: white;
+  border: 1px solid var(--gold);
+  padding: 9px 13px;
+  font-size: 22px;
+  border-radius: 7px;
+}
+
+.hero {
+  min-height: 540px;
+  padding: 90px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(35,17,10,.96), rgba(72,37,23,.83)),
+    url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=85") center/cover;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.tag {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 5vw, 58px);
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.hero p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #eadfd5;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 23px;
+  margin: 5px 8px 5px 0;
+  background: var(--gold);
+  color: #25150d;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+.btn-outline {
+  background: transparent;
+  color: white;
+  border: 1px solid var(--gold);
+}
+
+.hero-card {
+  width: 320px;
+  padding: 30px;
+  border: 1px solid rgba(255,255,255,.3);
+  background: rgba(255,255,255,.10);
+  border-radius: 18px;
+  backdrop-filter: blur(8px);
+}
+
+.hero-card h2 {
+  color: var(--gold);
+  font-size: 21px;
+  margin: 15px 0;
+}
+
+.hero-card p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.section {
+  padding: 80px 6%;
+  text-align: center;
+}
+
+.section-heading {
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.section-sub {
+  color: #77665a;
+  margin: 15px auto 40px;
+  line-height: 1.7;
+}
+
+.services {
+  background: var(--cream);
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.service-card {
+  background: var(--light);
+  padding: 28px;
+  text-align: left;
+  border-radius: 12px;
+  border: 1px solid #e6d5c0;
+  box-shadow: 0 5px 18px rgba(55,30,15,.07);
+}
+
+.service-card .emoji {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #76685e;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.about {
+  background: #e8d7c2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  text-align: left;
+  flex-wrap: wrap;
+}
+
+.about-box {
+  flex: 1;
+  min-width: 270px;
+  max-width: 500px;
+  padding: 38px;
+  background: var(--wood);
+  color: white;
+  border-radius: 15px;
+}
+
+.about-box h2 {
+  color: var(--gold);
+  margin-bottom: 18px;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 270px;
+  max-width: 550px;
+  line-height: 1.9;
+}
+
+.gallery {
+  background: var(--dark);
+  color: white;
+}
+
+.gallery .section-sub {
+  color: #c7b7a7;
+}
+
+.gallery-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.gallery-item {
+  height: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  text-align: left;
+  background: var(--wood);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .4s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-item::after {
+  content: " ";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent, rgba(20,10,5,.85));
+}
+
+.gallery-label {
+  position: absolute;
+  bottom: 23px;
+  left: 22px;
+  z-index: 2;
+}
+
+.gallery-label h3 {
+  font-size: 21px;
+  margin-bottom: 7px;
+}
+
+.gallery-label p {
+  color: #e7d6c6;
+  font-size: 13px;
+}
+
+.contact {
+  background: var(--cream);
+}
+
+.contact-card {
+  max-width: 700px;
+  margin: auto;
+  background: white;
+  padding: 38px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(50,25,10,.1);
+  line-height: 2;
+}
+
+.contact-card a {
+  color: var(--wood);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.contact-buttons {
+  margin-top: 22px;
+}
+
+.contact-buttons .btn {
+  color: #24130d;
+}
+
+footer {
+  padding: 35px 15px;
+  text-align: center;
+  background: var(--dark);
+  color: #e8d8c8;
+  line-height: 1.8;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 22px;
+  right: 20px;
+  z-index: 200;
+  padding: 15px 20px;
+  border-radius: 40px;
+  background: #168b48;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 15px #0004;
+}
+
+@media(max-width: 768px) {
+  header {
+    padding: 16px 4%;
+  }
+
+  .logo {
+    font-size: 15px;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--dark);
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 65px 6%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-card {
+    width: 100%;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .section {
+    padding: 60px 5%;
+  }
+
+  .section-heading {
+    font-size: 29px;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .service-card {
+    padding: 18px 13px;
+  }
+
+  .service-card h3 {
+    font-size: 15px;
+  }
+
+  .gallery-grid {
+    gap: 12px;
+  }
+
+  .gallery-item {
+    height: 190px;
+  }
+
+  .gallery-label {
+    left: 12px;
+    bottom: 14px;
+  }
+
+  .gallery-label h3 {
+    font-size: 15px;
+  }
+
+  .about {
+    gap: 25px;
+  }
+}
+
+@media(max-width: 380px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item {
+    height: 230px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    RAM NARESH VISHWAKARMA
+    <span>CARPENTER WORKS · LUCKNOW</span>
+  </div>
+
+  <button class="menu" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+
+  <nav id="nav">
+    <a href="#home" onclick="toggleMenu()">Home</a>
+    <a href="#services" onclick="toggleMenu()">Services</a>
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#gallery" onclick="toggleMenu()">Gallery</a>
+    <a href="#contact" onclick="toggleMenu()">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">5 YEARS OF CARPENTRY EXPERIENCE · LUCKNOW</div>
+
+    <h1>Beautiful Woodwork for Your Dream Home.</h1>
+
+    <p>
+      Furniture, wooden doors, beds, wardrobes,
+      kitchen furniture, repairing and interior
+      woodwork – crafted around your needs.
+    </p>
+
+    <a class="btn" href="#contact">Get a Free Enquiry</a>
+    <a class="btn btn-outline" href="tel:+918090696084">Call Now</a>
+  </div>
+
+  <div class="hero-card">
+    <div style="font-size:48px">🪚</div>
+    <h2>RAM NARESH VISHWAKARMA</h2>
+    <p>Professional Carpenter Works</p>
+    <p>5 Years of Experience</p>
+    <p>Serving Customers Across Lucknow</p>
+  </div>
+</section>
+
+<section class="section services" id="services">
+  <div class="tag">WHAT WE DO</div>
+  <h2 class="section-heading">Our Carpenter Services</h2>
+  <p class="section-sub">
+    Quality woodwork for homes, rooms and kitchens.
+  </p>
+
+  <div class="service-grid">
+    <div class="service-card">
+      <div class="emoji">🪑</div>
+      <h3>Furniture Making</h3>
+      <p>Custom furniture designed for your home and space.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="emoji">🚪</div>
+      <h3>Wooden Doors</h3>
+      <p>Wooden door making, fitting and installation.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="emoji">🛏️</div>
+      <h3>Beds & Tables</h3>
+      <p>Beautiful beds, tables and bedroom furniture.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="emoji">🗄️</div>
+      <h3>Wardrobes & Cabinets</h3>
+      <p>Storage solutions, cupboards and cabinets.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="emoji">🍽️</div>
+      <h3>Kitchen Furniture</h3>
+      <p>Kitchen cabinets and practical kitchen woodwork.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="emoji">🛠️</div>
+      <h3>Repairing & Interior Work</h3>
+      <p>Furniture repairs, adjustments and interior work.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="about-box">
+    <div class="tag">EXPERIENCE YOU CAN TRUST</div>
+    <h2>Craftsmanship for Your Home.</h2>
+    <p>
+      Discuss your ideas, measurements and requirements
+      directly with the carpenter.
+    </p>
+    <br>
+    <h3>5 Years Experience</h3>
+    <h3>Lucknow Service Area</h3>
+  </div>
+
+  <div class="about-text">
+    <div class="tag">ABOUT OUR WORK</div>
+    <h2 class="section-heading">Carpentry Made for Your Home</h2>
+    <p>
+      RAM NARESH VISHWAKARMA CARPENTER WORKS
+      provides carpentry services in Lucknow.
+      From furniture and wooden doors to wardrobes,
+      kitchen furniture, repairs and interior woodwork,
+      every project begins by understanding your needs.
+    </p>
+    <br>
+    <p>✓ Discuss your requirements directly.</p>
+    <p>✓ Ask for an estimate before starting.</p>
+    <p>✓ Confirm material, measurements and timeline.</p>
+    <p>✓ Contact directly by call or WhatsApp.</p>
+  </div>
+</section>
+
+<section class="section gallery" id="gallery">
+  <div class="tag">WOODWORK INSPIRATION</div>
+  <h2 class="section-heading">Our Work Gallery</h2>
+  <p class="section-sub">
+    Illustrative examples of furniture and carpentry styles.
+  </p>
+
+  <div class="gallery-grid">
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Living room furniture" loading="lazy">
+      <div class="gallery-label">
+        <h3>Furniture & TV Units</h3>
+        <p>Illustrative sample image</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Modern wooden interior" loading="lazy">
+      <div class="gallery-label">
+        <h3>Wooden Doors</h3>
+        <p>Illustrative sample image</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85" alt="Bedroom furniture" loading="lazy">
+      <div class="gallery-label">
+        <h3>Beds & Bedroom Furniture</h3>
+        <p>Illustrative sample image</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85" alt="Modern home interior" loading="lazy">
+      <div class="gallery-label">
+        <h3>Wardrobes & Cabinets</h3>
+        <p>Illustrative sample image</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Modern house interior" loading="lazy">
+      <div class="gallery-label">
+        <h3>Kitchen Furniture</h3>
+        <p>Illustrative sample image</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Interior woodwork" loading="lazy">
+      <div class="gallery-label">
+        <h3>Carpentry & Interior Work</h3>
+        <p>Illustrative sample image</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="tag">GET IN TOUCH</div>
+  <h2 class="section-heading">Contact Your Carpenter</h2>
+  <p class="section-sub">
+    Have a furniture or woodwork requirement?
+    Contact us directly.
+  </p>
+
+  <div class="contact-card">
+    <h2>RAM NARESH VISHWAKARMA</h2>
+    <p><strong>Business:</strong> Carpenter Works</p>
+    <p><strong>Experience:</strong> 5 Years</p>
+    <p><strong>Service Area:</strong> Lucknow</p>
+    <p><strong>Phone 1:</strong>
+      <a href="tel:+918090696084">8090696084</a>
+    </p>
+    <p><strong>Phone 2:</strong>
+      <a href="tel:+917897784895">7897784895</a>
+    </p>
+    <p><strong>Address:</strong> New Kashi Ram Colony,
+      Hans Khera, Para, Lucknow, Uttar Pradesh.
+    </p>
+
+    <div class="contact-buttons">
+      <a class="btn" href="tel:+918090696084">📞 Call Now</a>
+      <a class="btn" href="https://wa.me/918090696084?text=Hello%20Ram%20Naresh%20Ji%2C%20I%20need%20carpentry%20services.">
+        WhatsApp Enquiry
+      </a>
+    </div>
+
+    <br>
+    <a target="_blank" rel="noopener"
+      href="https://www.google.com/maps/search/?api=1&query=New+Kashi+Ram+Colony+Hans+Khera+Para+Lucknow">
+      📍 View Address on Google Maps
+    </a>
+  </div>
+</section>
+
+<footer>
+  <h3>RAM NARESH VISHWAKARMA CARPENTER WORKS</h3>
+  <p>Quality Woodwork · Furniture · Interior · Lucknow</p>
+  <p>Call: 8090696084 | 7897784895</p>
+  <p>© 2026 Carpenter Works. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/918090696084?text=Hello%2C%20I%20need%20carpentry%20services."
+target="_blank" rel="noopener">
+WhatsApp
+</a>
+
+<script>
+function toggleMenu() {
+  document.getElementById("nav").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
