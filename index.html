@@ -141,7 +141,9 @@ body {
 
 /* Repeating carpenter tool pattern */
 .tool-pattern-bg,
-.about {
+.about,
+.services,
+.gallery {
   background-color: #24332C;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cg fill='none' stroke='%23F4EFE6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' opacity='.12'%3E%3Cpath d='M20 55 L105 25 L125 45 L40 78 Z M28 65 L36 78 M42 60 L50 73 M56 55 L64 68 M70 50 L78 63 M84 45 L92 58'/%3E%3Cpath d='M190 35 L255 35 L270 53 L205 53 Z M205 53 L205 76 L255 76 L255 53 M215 76 L215 88 M245 76 L245 88'/%3E%3Cpath d='M30 160 L115 160 L115 178 L30 178 Z M45 160 L45 178 M60 160 L60 178 M75 160 L75 178'/%3E%3Cpath d='M210 125 L270 125 L270 140 L225 140 L225 185 L210 185 Z'/%3E%3Cpath d='M35 245 L80 215 L90 225 L45 255 Z M80 215 L105 240 M90 225 L115 250'/%3E%3Cpath d='M185 220 Q205 190 225 220 Q245 250 265 220 M195 230 Q215 205 235 230 Q250 245 260 230'/%3E%3Ccircle cx='150' cy='145' r='30'/%3E%3Ccircle cx='150' cy='145' r='21'/%3E%3Ccircle cx='150' cy='145' r='11'/%3E%3Cpath d='M145 280 L170 220 L180 225 L155 285 Z M170 220 L180 195'/%3E%3C/g%3E%3C/svg%3E");
   background-repeat: repeat;
@@ -153,7 +155,11 @@ body {
 /* Cream text on green background */
 .about h2,
 .about h3,
-.about p {
+.about p,
+.services .section-title,
+.services .section-sub,
+.gallery .section-title,
+.gallery .section-sub {
   color: #F4EFE6;
 }
 
@@ -199,8 +205,10 @@ body {
 /* Mobile background pattern */
 @media(max-width:600px) {
   .tool-pattern-bg,
-  .about {
-    background-size: 260px 260px;
+.about,
+.services,
+.gallery {
+  background-size: 260px 260px;
     background-position: center top;
   }
 }
@@ -325,8 +333,10 @@ body {
   </div>
   <div class="contact-box">
    <h3>Phone Number</h3>
-   <p><a href="tel:8090696084">8090696084</a></p>
-   <p><a href="tel:7897784895">7897784895</a></p>
+   <p>🟢📞 <a href="tel:8090696084">8090696084</a></p>
+<p>🟢📞 <a href="tel:7897784895">7897784895</a></p>
+
+   
    <a class="btn green" href="tel:8090696084">Call Now</a>
   </div>
   <div class="contact-box">
